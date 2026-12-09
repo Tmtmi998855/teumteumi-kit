@@ -36,8 +36,13 @@ def main():
         DOMAIN + PATH,
         headers={"Authorization": auth, "Content-Type": "application/json"},
     )
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        payload = json.loads(resp.read().decode("utf-8"))
+    try:
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            payload = json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as e:
+        body = e.read().decode("utf-8", errors="replace")
+        print(f"HTTP {e.code} error body: {body}")
+        raise
 
     raw_items = payload.get("data") or []
     items = []
