@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>틈트미 키트 · 유튜브 &amp; 실시간 쿠팡특가</title>
+<meta name="description" content="틈트미(@teumiteumi) 유튜브 · 블로그와 실시간 마감임박 쿠팡특가 모음">
+<style>
+  :root {
+    --bg: #FAF8F5;
+    --surface: #FFFFFF;
+    --surface-2: #F3EFEA;
+    --border: #E5DFD7;
+    --text: #1F1E1C;
+    --muted: #6E6A63;
+    --accent: #D95D24;
+    --accent-soft: #FFF1EA;
+    --red: #DC2626;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141311;
+      --surface: #1E1C19;
+      --surface-2: #282521;
+      --border: #36322D;
+      --text: #F5F2ED;
+      --muted: #A39D93;
+      --accent: #EB6D34;
+      --accent-soft: #362015;
+      --red: #F87171;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.5;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 24px 16px 64px; }
+  .hero {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
+    padding: 24px; margin-bottom: 24px;
+  }
+  .eyebrow {
+    display: inline-block; font-size: 12px; font-weight: 700; color: var(--accent);
+    background: var(--accent-soft); padding: 4px 10px; border-radius: 999px; margin-bottom: 10px;
+  }
+  h1 { font-size: 26px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 8px; }
+  .hero-sub { font-size: 15px; color: var(--muted); margin-bottom: 18px; }
+  .channel-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px;
+  }
+  .channel-card {
+    display: block; text-decoration: none; color: var(--text);
+    background: var(--surface-2); border: 1px solid var(--border); border-radius: 14px;
+    padding: 16px; transition: transform 0.15s ease;
+  }
+  .channel-card:hover { transform: translateY(-2px); border-color: var(--accent); }
+  .channel-title { font-size: 16px; font-weight: 800; margin-bottom: 4px; }
+  .channel-desc { font-size: 13px; color: var(--muted); }
+
+  .sec-head {
+    display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap;
+    gap: 8px; margin-bottom: 14px;
+  }
+  .sec-head h2 { font-size: 20px; font-weight: 800; }
+  .sec-meta { font-size: 12px; color: var(--muted); }
+  .notice {
+    font-size: 12px; color: var(--muted); background: var(--surface);
+    border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; margin-bottom: 14px;
+  }
+  .deals-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px;
+  }
+  .deal-card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+    overflow: hidden; display: flex; flex-direction: column;
+  }
+  .deal-img {
+    width: 100%; aspect-ratio: 1 / 1; object-fit: cover; background: var(--surface-2);
+  }
+  .deal-body { padding: 14px; flex: 1; display: flex; flex-direction: column; }
+  .deal-cat { font-size: 11px; color: var(--muted); font-weight: 700; margin-bottom: 4px; }
+  .deal-title { font-size: 14px; font-weight: 700; margin-bottom: 8px; flex: 1; }
+  .deal-price-row { display: flex; align-items: baseline; gap: 6px; margin-bottom: 10px; }
+  .deal-rate { font-size: 16px; font-weight: 800; color: var(--red); }
+  .deal-price { font-size: 17px; font-weight: 800; }
+  .deal-btn {
+    display: block; text-align: center; text-decoration: none;
+    background: var(--accent); color: #fff; font-size: 13px; font-weight: 700;
+    padding: 9px; border-radius: 9px;
+  }
+  .empty {
+    background: var(--surface); border: 1px dashed var(--border); border-radius: 14px;
+    padding: 28px; text-align: center; color: var(--muted); font-size: 14px;
+  }
+  footer {
+    margin-top: 32px; font-size: 12px; color: var(--muted); text-align: center;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section class="hero">
+    <span class="eyebrow">틈트미 · 자동화 &amp; 생활 리뷰 허브</span>
+    <h1>유튜브와 블로그, 그리고 오늘의 쿠팡특가</h1>
+    <p class="hero-sub">주식·AI 자동화 이야기와 일상 리뷰를 한곳에 모았어요. 자료와 가이드는 준비되는 대로 여기에 바로 올릴게요.</p>
+    <div class="channel-grid">
+      <a class="channel-card" href="https://youtube.com/@teumiteumi?si=VYWvQ4utOEPdRbfJ" target="_blank" rel="noopener">
+        <div class="channel-title">▶ 유튜브 · 틈트미 (@teumiteumi)</div>
+        <div class="channel-desc">주식·기업 분석 숏츠와 자동화 이야기 바로 보기 ↗</div>
+      </a>
+      <a class="channel-card" href="https://blog.naver.com/pickuppoint" target="_blank" rel="noopener">
+        <div class="channel-title">📝 블로그 · 틈틈히 하루 30분</div>
+        <div class="channel-desc">직접 써보고 고른 생활템·리뷰 모음 바로 가기 ↗</div>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <h2>⚡ 실시간 마감임박 쿠팡특가</h2>
+      <div class="sec-meta" id="updatedAt">업데이트 대기 중</div>
+    </div>
+    <div class="notice">
+      이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 가격·재고는 실시간으로 변동됩니다.
+    </div>
+    <div id="dealsBox" class="empty">쿠팡파트너스 API 키가 연결되면 매일 자동으로 특가 상품이 채워져요.</div>
+  </section>
+
+  <footer>© 2026 틈트미 (@teumiteumi)</footer>
+</div>
+
+<script>
+fetch("deals.json?t=" + Date.now())
+  .then(r => r.ok ? r.json() : null)
+  .then(data => {
+    if (!data || !Array.isArray(data.items) || data.items.length === 0) return;
+    document.getElementById("updatedAt").textContent = (data.updated_at || "") + " 기준";
+    const box = document.getElementById("dealsBox");
+    box.className = "deals-grid";
+    box.innerHTML = data.items.map(it => `
+      <div class="deal-card">
+        ${it.productImage ? `<img class="deal-img" src="${it.productImage}" alt="">` : ""}
+        <div class="deal-body">
+          <div class="deal-cat">${it.categoryName || "쿠팡특가"}</div>
+          <div class="deal-title">${it.productName || ""}</div>
+          <div class="deal-price-row">
+            ${it.discountRate ? `<span class="deal-rate">${it.discountRate}%</span>` : ""}
+            <span class="deal-price">${Number(it.productPrice || 0).toLocaleString()}원</span>
+          </div>
+          <a class="deal-btn" href="${it.productUrl}" target="_blank" rel="noopener nofollow">쿠팡에서 보기 ↗</a>
+        </div>
+      </div>
+    `).join("");
+  })
+  .catch(() => {});
+</script>
+</body>
+</html>
