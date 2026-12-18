@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-18 12:55",
+  "updated_at": "2026-12-18 20:58",
   "items": [
     {
       "productId": 9371774,
       "productName": "코카콜라 오리지널",
       "productPrice": 23430.0,
-      "productImage": "https://static.coupangcdn.com/image/retail/images/45775547563672-e9b83757-fd28-4a5d-92de-7ce0af9bf330.jpg",
+      "productImage": "https://img3c.coupangcdn.com/image/retail/images/45775547563672-e9b83757-fd28-4a5d-92de-7ce0af9bf330.jpg",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0506237&pageKey=9371774&itemId=22420087522&vendorItemId=88377301407&traceid=V0-143-90293e766f4ba76f&pt=0&slot=1",
       "categoryName": "식품",
       "isRocket": true
@@ -14,7 +14,7 @@
       "productId": 9391860017,
       "productName": "스프라이트 제로 사이다",
       "productPrice": 16260.0,
-      "productImage": "https://image5.coupangcdn.com/image/retail/images/679853967015513-452dcf75-38f5-4485-865b-f658447bcb86.jpg",
+      "productImage": "https://img3a.coupangcdn.com/image/retail/images/679853967015513-452dcf75-38f5-4485-865b-f658447bcb86.jpg",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0506237&pageKey=9391860017&itemId=24339427562&vendorItemId=88377301288&traceid=V0-143-cdae41a591c40b3c&pt=0&slot=2",
       "categoryName": "식품",
       "isRocket": true
@@ -23,7 +23,7 @@
       "productId": 8157286425,
       "productName": "파워에이드 마운틴 블라스트",
       "productPrice": 21900.0,
-      "productImage": "https://img3c.coupangcdn.com/image/retail/images/36145048252261-5d1ae7f2-d59b-4194-baef-461793e3195b.jpg",
+      "productImage": "https://img4a.coupangcdn.com/image/retail/images/36145048252261-5d1ae7f2-d59b-4194-baef-461793e3195b.jpg",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0506237&pageKey=8157286425&itemId=20072566228&vendorItemId=3000415078&traceid=V0-143-41c0e706ad6363ca&pt=0&slot=3",
       "categoryName": "식품",
       "isRocket": true
@@ -32,89 +32,26 @@
       "productId": 8245824385,
       "productName": "조지아 크래프트 아메리카노",
       "productPrice": 23420.0,
-      "productImage": "https://image11.coupangcdn.com/image/retail/images/612679576866745-4943478e-3529-417a-9e9e-1f447e90c1d1.jpg",
+      "productImage": "https://image12.coupangcdn.com/image/retail/images/612679576866745-4943478e-3529-417a-9e9e-1f447e90c1d1.jpg",
       "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0506237&pageKey=8245824385&itemId=27239055720&vendorItemId=94034890092&traceid=V0-143-00e11449d3264cef&pt=0&slot=4",
       "categoryName": "식품",
       "isRocket": true
     },
     {
-      "productId": 10000011592868,
-      "productName": "★종일 종합이용권 1인",
-      "productPrice": 67000.0,
-      "productImage": "https://image3.coupangcdn.com/image/travel_reactor/travelSeller/common/A01310517/18c39e32-850b-4247-a36f-77fa49be320b.jpg",
-      "productUrl": "https://link.coupang.com/re/AFFTDP?lptag=AF0506237&pageKey=10000011592868&vendorItemId=70000323225082&itemId=20002267806313&traceid=V0-143-558ce205684d5588&pt=0&slot=5",
-      "categoryName": "국내투어",
-      "isRocket": false
-    },
-    {
-      "productId": 9430255074,
-      "productName": "레이즈 더블 크런치 씨위드 감자칩",
-      "productPrice": 7440.0,
-      "productImage": "https://image8.coupangcdn.com/image/retail/images/78288565201975-8c299645-9696-4b67-a5e9-9bdb5cb753bc.jpg",
-      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0506237&pageKey=9430255074&itemId=28037449667&vendorItemId=94994443807&traceid=V0-143-a020c3eb3419f9f3&pt=0&slot=6",
-      "categoryName": "식품",
+      "productId": 201860684,
+      "productName": "탐사 고양이 두부모래 7 L(2.8 kg)",
+      "productPrice": 25990.0,
+      "productImage": "https://image5.coupangcdn.com/image/retail/images/886894950603001-a70e437a-1411-4f00-b7a3-71c533d4bed5.jpg",
+      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0506237&pageKey=201860684&itemId=589440615&vendorItemId=4543610276&traceid=V0-143-7f90cf56704bf3a8&pt=0&slot=5",
+      "categoryName": "반려/애완용품",
       "isRocket": true
     },
     {
-      "productId": 10000011381151,
-      "productName": "★선착순 골박★ 실버시즌 주간권 대인 (NB390295)",
-      "productPrice": 62000.0,
-      "productImage": "https://image7.coupangcdn.com/image/travel_reactor/travelSeller/common/A01316233/68417628-996f-4a69-8639-4c7c64caafda.jpg",
-      "productUrl": "https://link.coupang.com/re/AFFTDP?lptag=AF0506237&pageKey=10000011381151&vendorItemId=70000323230919&itemId=20002267812950&traceid=V0-143-3544444dfa6d3390&pt=0&slot=7",
-      "categoryName": "국내투어",
-      "isRocket": false
-    },
-    {
-      "productId": 10000011591490,
-      "productName": "★★특가★ 롯데월드 아쿠아리움 1인권",
-      "productPrice": 37000.0,
-      "productImage": "https://image1.coupangcdn.com/image/travel_reactor/travelSeller/common/A01310517/de6934f5-d2e8-49ca-bd15-3a2cea400d9d.jpg",
-      "productUrl": "https://link.coupang.com/re/AFFTDP?lptag=AF0506237&pageKey=10000011591490&vendorItemId=70000323080510&itemId=20002267654582&traceid=V0-143-339d136cd7ec092e&pt=0&slot=8",
-      "categoryName": "국내투어",
-      "isRocket": false
-    },
-    {
-      "productId": 10000011590521,
-      "productName": "★골드박스★ 50% 아기상어 비밀 초대장",
-      "productPrice": 23000.0,
-      "productImage": "https://image11.coupangcdn.com/image/travel_reactor/travelSeller/common/A00831726/56bb67f1-180b-44e7-b29d-03aaf41c819c.jpg",
-      "productUrl": "https://link.coupang.com/re/AFFTDP?lptag=AF0506237&pageKey=10000011590521&vendorItemId=70000323085534&itemId=20002267659705&traceid=V0-143-388009a73fa7fb88&pt=0&slot=9",
-      "categoryName": "국내투어",
-      "isRocket": false
-    },
-    {
-      "productId": 10000011488443,
-      "productName": "[골드박스]3시간_어른(~1/31)",
-      "productPrice": 15000.0,
-      "productImage": "https://image5.coupangcdn.com/image/travel_reactor/travelSeller/common/A00428744/27473fc5-ec65-4472-a51e-cf2953d59ae4.jpg",
-      "productUrl": "https://link.coupang.com/re/AFFTDP?lptag=AF0506237&pageKey=10000011488443&vendorItemId=70000323113062&itemId=20002267688962&traceid=V0-143-6fd2ea4ebe1e86e9&pt=0&slot=10",
-      "categoryName": "국내투어",
-      "isRocket": false
-    },
-    {
-      "productId": 10000011592870,
-      "productName": "★로우3시즌 1인 종일권",
-      "productPrice": 46000.0,
-      "productImage": "https://image8.coupangcdn.com/image/travel_reactor/travelSeller/common/A01310517/f7d2aa09-a642-4159-ba0c-ac788c458127.jpg",
-      "productUrl": "https://link.coupang.com/re/AFFTDP?lptag=AF0506237&pageKey=10000011592870&vendorItemId=70000323226785&itemId=20002267808026&traceid=V0-143-e9995a62c46258d8&pt=0&slot=11",
-      "categoryName": "국내투어",
-      "isRocket": false
-    },
-    {
-      "productId": 5237524521,
-      "productName": "휘슬러 에센 레드 실리콘 볶음스푼",
-      "productPrice": 19900.0,
-      "productImage": "https://image3.coupangcdn.com/image/vendor_inventory/c2d6/1d8d76d8272a5f23d8df0d30126f41b4ecb0cb696e1e812e29d0fddf4276.jpg",
-      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0506237&pageKey=5237524521&itemId=7390770068&vendorItemId=5253298249&traceid=V0-143-87daa5ad9256788b&pt=0&slot=12",
-      "categoryName": "주방용품",
-      "isRocket": true
-    },
-    {
-      "productId": 7992079901,
-      "productName": "데니그리스 유기농 사과 식초",
-      "productPrice": 8060.0,
-      "productImage": "https://image10.coupangcdn.com/image/retail/images/45561989066597-47a4d20d-4337-4e2d-a3cb-e6dcd1e12206.jpg",
-      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0506237&pageKey=7992079901&itemId=11652049882&vendorItemId=78926482958&traceid=V0-143-7d417438a3743381&pt=0&slot=13",
+      "productId": 9455071707,
+      "productName": "대야농협 2026년산 햅쌀 큰들의꿈 신동진 완전미",
+      "productPrice": 32980.0,
+      "productImage": "https://img2a.coupangcdn.com/image/retail/images/3651805086926-9123013a-d15d-40cc-b6dd-1ec6d2e11a1f.jpg",
+      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0506237&pageKey=9455071707&itemId=28131223272&vendorItemId=95086842151&traceid=V0-143-5d52fdb333b125b6&pt=0&slot=6",
       "categoryName": "식품",
       "isRocket": true
     },
@@ -122,99 +59,180 @@
       "productId": 9544700772,
       "productName": "키루에 행거 이동식행거 스탠드 옷걸이행거 이동식 튼튼한행거 스탠드행거 철제 다용도",
       "productPrice": 23600.0,
-      "productImage": "https://img2c.coupangcdn.com/image/vendor_inventory/27b8/de64cbd90ae1969afd555ad4de697a21a604e4135c13c4b7549f8e7f9c5c.jpg",
-      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0506237&pageKey=9544700772&itemId=28474327292&vendorItemId=96274810115&traceid=V0-143-74b5b04faa8d478d&pt=0&slot=14",
+      "productImage": "https://img1c.coupangcdn.com/image/vendor_inventory/1d8d/702fce83985faf7b55ee4a22f722b96e3d2b777214424425f53f7ed3315a.png",
+      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0506237&pageKey=9544700772&itemId=28474327263&vendorItemId=96274810113&traceid=V0-143-74b5b04faa8d478d&pt=0&slot=7",
       "categoryName": "가구/홈인테리어",
-      "isRocket": true
-    },
-    {
-      "productId": 201860684,
-      "productName": "탐사 고양이 두부모래 7 L(2.8 kg)",
-      "productPrice": 25990.0,
-      "productImage": "https://image13.coupangcdn.com/image/retail/images/886894950603001-a70e437a-1411-4f00-b7a3-71c533d4bed5.jpg",
-      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0506237&pageKey=201860684&itemId=589440615&vendorItemId=4543610276&traceid=V0-143-7f90cf56704bf3a8&pt=0&slot=15",
-      "categoryName": "반려/애완용품",
       "isRocket": true
     },
     {
       "productId": 9196345662,
       "productName": "단미 고구마 듀얼 손난로 보조배터리 전기 핫팩 충전식 주머니 난로 2p",
       "productPrice": 35100.0,
-      "productImage": "https://img2c.coupangcdn.com/image/retail/images/2025/11/19/14/1/007b0c0a-6def-4797-8980-17d57e762425.jpg",
-      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0506237&pageKey=9196345662&itemId=27146244203&vendorItemId=94114100290&traceid=V0-143-ba096fdda1826649&pt=0&slot=16",
+      "productImage": "https://image3.coupangcdn.com/image/retail/images/2025/11/19/14/9/c028e546-ffca-4b0c-b383-d55625fae328.jpg",
+      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0506237&pageKey=9196345662&itemId=27146244205&vendorItemId=94114100291&traceid=V0-143-ba096fdda1826649&pt=0&slot=8",
       "categoryName": "가전디지털",
-      "isRocket": true
-    },
-    {
-      "productId": 8997954886,
-      "productName": "연세두유 무가당 국산약콩 99%",
-      "productPrice": 14650.0,
-      "productImage": "https://image11.coupangcdn.com/image/retail/images/2025/07/03/11/3/52b52aa1-a792-4f5a-aa44-7a55beea00eb.jpg",
-      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0506237&pageKey=8997954886&itemId=25946550087&vendorItemId=92929699842&traceid=V0-143-a7dbf10533de053a&pt=0&slot=17",
-      "categoryName": "식품",
-      "isRocket": true
-    },
-    {
-      "productId": 9455071707,
-      "productName": "대야농협 2026년산 햅쌀 큰들의꿈 신동진 완전미",
-      "productPrice": 32980.0,
-      "productImage": "https://image10.coupangcdn.com/image/retail/images/3651805086926-9123013a-d15d-40cc-b6dd-1ec6d2e11a1f.jpg",
-      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0506237&pageKey=9455071707&itemId=28131223272&vendorItemId=95086842151&traceid=V0-143-5d52fdb333b125b6&pt=0&slot=18",
-      "categoryName": "식품",
       "isRocket": true
     },
     {
       "productId": 9235174023,
       "productName": "다우니 호텔 컬렉션 화이트티 초고농축 섬유유연제 본품",
       "productPrice": 19920.0,
-      "productImage": "https://img3a.coupangcdn.com/image/retail/images/213802933679323-888bffef-58ca-4f23-a151-ad3160c9d456.jpg",
-      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0506237&pageKey=9235174023&itemId=26803409478&vendorItemId=93773827051&traceid=V0-143-253d16c279907f21&pt=0&slot=19",
+      "productImage": "https://image15.coupangcdn.com/image/retail/images/213802933679323-888bffef-58ca-4f23-a151-ad3160c9d456.jpg",
+      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0506237&pageKey=9235174023&itemId=26803409478&vendorItemId=93773827051&traceid=V0-143-253d16c279907f21&pt=0&slot=9",
       "categoryName": "생활용품",
       "isRocket": true
     },
     {
-      "productId": 6081904719,
-      "productName": "숙면예감 대형 메밀 사각배개",
-      "productPrice": 18300.0,
-      "productImage": "https://img2c.coupangcdn.com/image/retail/images/1823833422907152-583e4005-2515-4b92-b370-9431099fbecf.jpg",
-      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0506237&pageKey=6081904719&itemId=5946587083&vendorItemId=85191545188&traceid=V0-143-562bec5899d5aa10&pt=0&slot=20",
-      "categoryName": "가구/홈인테리어",
+      "productId": 8997954886,
+      "productName": "연세두유 무가당 국산약콩 99%",
+      "productPrice": 14650.0,
+      "productImage": "https://image2.coupangcdn.com/image/retail/images/2025/07/03/11/3/52b52aa1-a792-4f5a-aa44-7a55beea00eb.jpg",
+      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0506237&pageKey=8997954886&itemId=25946550087&vendorItemId=92929699842&traceid=V0-143-a7dbf10533de053a&pt=0&slot=10",
+      "categoryName": "식품",
+      "isRocket": true
+    },
+    {
+      "productId": 10000011592868,
+      "productName": "★종일 종합이용권 1인",
+      "productPrice": 67000.0,
+      "productImage": "https://static.coupangcdn.com/image/travel_reactor/travelSeller/common/A01310517/18c39e32-850b-4247-a36f-77fa49be320b.jpg",
+      "productUrl": "https://link.coupang.com/re/AFFTDP?lptag=AF0506237&pageKey=10000011592868&vendorItemId=70000323225082&itemId=20002267806313&traceid=V0-143-558ce205684d5588&pt=0&slot=11",
+      "categoryName": "국내투어",
+      "isRocket": false
+    },
+    {
+      "productId": 10000011381151,
+      "productName": "★선착순 골박★ 실버시즌 주간권 대인 (NB390295)",
+      "productPrice": 62000.0,
+      "productImage": "https://image9.coupangcdn.com/image/travel_reactor/travelSeller/common/A01316233/68417628-996f-4a69-8639-4c7c64caafda.jpg",
+      "productUrl": "https://link.coupang.com/re/AFFTDP?lptag=AF0506237&pageKey=10000011381151&vendorItemId=70000323230919&itemId=20002267812950&traceid=V0-143-3544444dfa6d3390&pt=0&slot=12",
+      "categoryName": "국내투어",
+      "isRocket": false
+    },
+    {
+      "productId": 6305640412,
+      "productName": "[로켓프레시] 대패킹 진짜 정삼겹 옛날냉삼 (냉동)",
+      "productPrice": 21600.0,
+      "productImage": "https://img2c.coupangcdn.com/image/retail/images/593606494024484-7bfa6933-5518-46af-8c5e-248fcc3d8f6e.jpg",
+      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0506237&pageKey=6305640412&itemId=13061329763&vendorItemId=80323933655&traceid=V0-143-526f406a0983caae&pt=0&slot=13",
+      "categoryName": "로켓프레시",
       "isRocket": true
     },
     {
       "productId": 7196702728,
       "productName": "펑크린 울트라겔 배수관 세정제",
       "productPrice": 10110.0,
-      "productImage": "https://img3c.coupangcdn.com/image/retail/images/122634733607541-732370a5-28e7-44e3-83cb-2be45947d12c.png",
-      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0506237&pageKey=7196702728&itemId=18202284707&vendorItemId=88825982856&traceid=V0-143-ff5e96dc0f792c04&pt=0&slot=21",
+      "productImage": "https://image3.coupangcdn.com/image/retail/images/122634733607541-732370a5-28e7-44e3-83cb-2be45947d12c.png",
+      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0506237&pageKey=7196702728&itemId=18202284707&vendorItemId=88825982856&traceid=V0-143-ff5e96dc0f792c04&pt=0&slot=14",
       "categoryName": "생활용품",
       "isRocket": true
     },
     {
-      "productId": 9188011353,
-      "productName": "토요요 하마베이 공구놀이 152p 세트 BY-HM",
-      "productPrice": 29900.0,
-      "productImage": "https://image9.coupangcdn.com/image/retail/images/2026/09/30/13/4/9290a619-bea5-4c3e-8e9f-35241e162fe5.jpg",
-      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0506237&pageKey=9188011353&itemId=27107568195&vendorItemId=96121379877&traceid=V0-143-a6bf3d1f556987fc&pt=0&slot=22",
-      "categoryName": "완구/취미",
+      "productId": 5237524521,
+      "productName": "휘슬러 에센 레드 실리콘 볶음스푼",
+      "productPrice": 19900.0,
+      "productImage": "https://img4a.coupangcdn.com/image/vendor_inventory/c2d6/1d8d76d8272a5f23d8df0d30126f41b4ecb0cb696e1e812e29d0fddf4276.jpg",
+      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0506237&pageKey=5237524521&itemId=7390770068&vendorItemId=5253298249&traceid=V0-143-87daa5ad9256788b&pt=0&slot=15",
+      "categoryName": "주방용품",
       "isRocket": true
     },
     {
-      "productId": 6701873925,
-      "productName": "[로켓프레시] 엠보그 버거용 슬라이스 치즈",
-      "productPrice": 10480.0,
-      "productImage": "https://image9.coupangcdn.com/image/retail/images/711652723374821-5e9845e1-a80f-4645-acaa-0b846be82c6a.jpg",
-      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0506237&pageKey=6701873925&itemId=24534325876&vendorItemId=91546918803&traceid=V0-143-63cb3fe2d521f5bf&pt=0&slot=23",
-      "categoryName": "로켓프레시",
+      "productId": 10000011591490,
+      "productName": "★★특가★ 롯데월드 아쿠아리움 1인권",
+      "productPrice": 37000.0,
+      "productImage": "https://image3.coupangcdn.com/image/travel_reactor/travelSeller/common/A01310517/de6934f5-d2e8-49ca-bd15-3a2cea400d9d.jpg",
+      "productUrl": "https://link.coupang.com/re/AFFTDP?lptag=AF0506237&pageKey=10000011591490&vendorItemId=70000323080510&itemId=20002267654582&traceid=V0-143-339d136cd7ec092e&pt=0&slot=16",
+      "categoryName": "국내투어",
+      "isRocket": false
+    },
+    {
+      "productId": 5455506230,
+      "productName": "블루밍 안심세척 방수비데",
+      "productPrice": 169000.0,
+      "productImage": "https://image8.coupangcdn.com/image/retail/images/96222074080990-8ccbcedf-4356-41c3-8a47-4f08a335c5ce.jpg",
+      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0506237&pageKey=5455506230&itemId=8337256071&vendorItemId=75625078264&traceid=V0-143-fdb6297dd06742bc&pt=0&slot=17",
+      "categoryName": "가전디지털",
       "isRocket": true
     },
     {
-      "productId": 6305640412,
-      "productName": "[로켓프레시] 대패킹 진짜 정삼겹 옛날냉삼 (냉동)",
-      "productPrice": 21600.0,
-      "productImage": "https://img3a.coupangcdn.com/image/retail/images/593606494024484-7bfa6933-5518-46af-8c5e-248fcc3d8f6e.jpg",
-      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0506237&pageKey=6305640412&itemId=13061329763&vendorItemId=80323933655&traceid=V0-143-526f406a0983caae&pt=0&slot=24",
-      "categoryName": "로켓프레시",
+      "productId": 10000011590521,
+      "productName": "★골드박스★ 50% 아기상어 비밀 초대장",
+      "productPrice": 23000.0,
+      "productImage": "https://img1a.coupangcdn.com/image/travel_reactor/travelSeller/common/A00831726/56bb67f1-180b-44e7-b29d-03aaf41c819c.jpg",
+      "productUrl": "https://link.coupang.com/re/AFFTDP?lptag=AF0506237&pageKey=10000011590521&vendorItemId=70000323085534&itemId=20002267659705&traceid=V0-143-388009a73fa7fb88&pt=0&slot=18",
+      "categoryName": "국내투어",
+      "isRocket": false
+    },
+    {
+      "productId": 10000011591001,
+      "productName": "(골드박스)1인 입장권 1인권",
+      "productPrice": 32000.0,
+      "productImage": "https://image11.coupangcdn.com/image/travel_reactor/travelSeller/common/A00668506/75cf6f82-5b3b-41b4-b9ec-322df82711d6.jpg",
+      "productUrl": "https://link.coupang.com/re/AFFTDP?lptag=AF0506237&pageKey=10000011591001&vendorItemId=70000323040821&itemId=20002267612174&traceid=V0-143-0dd78d5de246fe00&pt=0&slot=19",
+      "categoryName": "국내투어",
+      "isRocket": false
+    },
+    {
+      "productId": 6081904719,
+      "productName": "숙면예감 대형 메밀 사각배개",
+      "productPrice": 18300.0,
+      "productImage": "https://image7.coupangcdn.com/image/vendor_inventory/2123/432b61bf69b86a45d71da82c88b2f1760246a00db77a56fb160baf3ae886.jpg",
+      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0506237&pageKey=6081904719&itemId=5946587066&vendorItemId=85191545177&traceid=V0-143-562bec5899d5aa10&pt=0&slot=20",
+      "categoryName": "가구/홈인테리어",
+      "isRocket": true
+    },
+    {
+      "productId": 10000011488443,
+      "productName": "[골드박스]3시간_어른(~1/31)",
+      "productPrice": 15000.0,
+      "productImage": "https://static.coupangcdn.com/image/travel_reactor/travelSeller/common/A00428744/27473fc5-ec65-4472-a51e-cf2953d59ae4.jpg",
+      "productUrl": "https://link.coupang.com/re/AFFTDP?lptag=AF0506237&pageKey=10000011488443&vendorItemId=70000323113062&itemId=20002267688962&traceid=V0-143-6fd2ea4ebe1e86e9&pt=0&slot=21",
+      "categoryName": "국내투어",
+      "isRocket": false
+    },
+    {
+      "productId": 10000011592869,
+      "productName": "★종일 종합이용권 1인",
+      "productPrice": 49000.0,
+      "productImage": "https://image15.coupangcdn.com/image/travel_reactor/travelSeller/common/A01310517/86717218-ea36-47fe-b499-8ea20c8258ce.jpg",
+      "productUrl": "https://link.coupang.com/re/AFFTDP?lptag=AF0506237&pageKey=10000011592869&vendorItemId=70000323225143&itemId=20002267807954&traceid=V0-143-65fc73794d24dece&pt=0&slot=22",
+      "categoryName": "국내투어",
+      "isRocket": false
+    },
+    {
+      "productId": 7621724421,
+      "productName": "캐리어 클라윈드 슬림형 냉장고 155L 방문설치",
+      "productPrice": 239000.0,
+      "productImage": "https://image5.coupangcdn.com/image/retail/images/25771892747258-beeba2b2-81aa-4cbf-85a3-21e85378db8b.png",
+      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0506237&pageKey=7621724421&itemId=20208758365&vendorItemId=87298914562&traceid=V0-143-f014696650f87082&pt=0&slot=23",
+      "categoryName": "가전디지털",
+      "isRocket": true
+    },
+    {
+      "productId": 10000011592870,
+      "productName": "★로우3시즌 1인 종일권",
+      "productPrice": 46000.0,
+      "productImage": "https://image8.coupangcdn.com/image/travel_reactor/travelSeller/common/A01310517/f7d2aa09-a642-4159-ba0c-ac788c458127.jpg",
+      "productUrl": "https://link.coupang.com/re/AFFTDP?lptag=AF0506237&pageKey=10000011592870&vendorItemId=70000323226785&itemId=20002267808026&traceid=V0-143-e9995a62c46258d8&pt=0&slot=24",
+      "categoryName": "국내투어",
+      "isRocket": false
+    },
+    {
+      "productId": 6468225331,
+      "productName": "더국민 돌자반 볶음",
+      "productPrice": 10000.0,
+      "productImage": "https://img3a.coupangcdn.com/image/rs_quotation_api/gr8fmgqu/657009b0ceca4a02aba292d23f05a944.jpg",
+      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0506237&pageKey=6468225331&itemId=25880373897&vendorItemId=92866402262&traceid=V0-143-1cde97b1b0ce2f6d&pt=0&slot=25",
+      "categoryName": "식품",
+      "isRocket": true
+    },
+    {
+      "productId": 1085232082,
+      "productName": "브리츠 휴대용 FM AM 아날로그 라디오",
+      "productPrice": 39800.0,
+      "productImage": "https://img2c.coupangcdn.com/image/vendor_inventory/fd48/82d375ac3ca27e648ccdf6b6f5eb4ab65be777a3dc7a2db0a70a49af5dcc.jpg",
+      "productUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF0506237&pageKey=1085232082&itemId=2039198739&vendorItemId=70038599357&traceid=V0-143-f65eafd71ba22a65&pt=0&slot=26",
+      "categoryName": "가전디지털",
       "isRocket": true
     }
   ]
